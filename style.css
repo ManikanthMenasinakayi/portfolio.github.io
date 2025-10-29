@@ -1,0 +1,222 @@
+/* style.css */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* A good practice to include */
+}
+
+body{
+    background-color: #2C2C2C;
+    font-family: sans-serif; /* Set a default font */
+    background-image: cover;
+}
+
+/* --- Navigation Bar --- */
+.index{
+    display: flex;
+    justify-content: space-around; /* Distributes items evenly with space between them */
+    flex-wrap: wrap; /* Allows items to wrap to a new line on small screens */
+    list-style-type: none;
+    background-color: #1C1C1C;
+    width: 100%;
+    position: fixed;
+}
+
+/* ul li{
+    float: left;
+} */
+
+.index li a{
+    display: block;
+    color: #F5F5F5;
+    text-decoration: none;
+    text-align: center;
+    padding: 14px 10px ;
+    font-size: larger;
+    width: 100%;
+}
+
+.index li a:hover{
+  background-color: #70B9B0;
+  border-radius: 2rem;
+}
+
+/* --- Main Content Section --- */
+.main-content {
+    /* Use flexbox to center content vertically on the page */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: calc(100vh - 56px); /* 100vh minus the navbar height */
+    text-align: center;
+}
+
+.photo {
+    width: 400px;
+    height: 500px;
+    margin-bottom: 20px; /* Adds space between photo and name */
+}
+.photo img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* This will crop the image to fit the container */
+    border-radius: 50%; /* Makes the image a perfect circle */
+}
+
+.name {
+    font-size: 4rem; /* Adjusted for better proportion */
+    font-family: 'Poppins', sans-serif; /* Use your preferred font */
+    color: #fff; /* A color that works well on the brown background */
+}
+
+.tagline{
+    font-size: 1.5rem;
+    color: rgb(234, 214, 214);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0px;
+    margin-bottom: 50px;
+}
+
+h1{
+    color: #ccc;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-bottom: 10px;
+}
+
+.gallery{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+div.gallery-item {
+  margin: 5px;
+  border: 1px solid #ccc;
+  width: 22%;
+}
+
+div.gallery-item:hover {
+  border: 1px solid #777;
+}
+
+div.gallery-item img {
+  width: 100%;
+  height: auto;
+}
+
+div.gallery-item div.desc {
+  padding: 15px;
+  text-align: center;
+  background-color: #ccc;
+}
+
+@media only screen and (max-width: 700px) {
+  div.gallery-item {
+    width: 45%;
+  }
+}
+
+@media only screen and (max-width: 500px) {
+  div.gallery-item {
+    width: 100%;
+  }
+}
+
+footer{
+    height: 5rem;
+    width: 100%;
+    background-color: #1C1C1C;
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 50px;
+}
+
+footer div a{
+    display: inline-block;
+    color: #D4D4D4;
+    font-size: 3rem;
+    /* transition: color 0.3s ease; */
+}
+
+footer div a:hover{
+    border: 1px solid whitesmoke;
+    color: #A98E71;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+footer p{
+    color: #D4D4D4;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* ABOUT */
+.about{
+    position: relative;
+    top: 50px;
+    color: #D4D4D4;
+    height: 750px;
+}
+
+div .head{
+    font-size: 3rem;
+    font-family: sans-serif;
+    background-color: #4e5050;
+}
+
+div p{
+    font-size: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* CONTACT */
+/* .form-body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* padding: 20px; */
+/* } */
+
+/* div .form{
+    height: 90vh;
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #70B9B0;
+    border-radius: 20px;
+    padding: 20px;
+} */ 
+
+/* This is the container that centers the entire form */
+.form-body {
+    display: flex;
+    justify-content: center; /* Horizontally centers the form */
+    align-items: center;     /* Vertically centers the form */
+    height: calc(100vh - 60px); /* Use full viewport height, minus the navbar height */
+    width: 100%; /* Ensure it spans the full width */
+}
+
+/* This styles the form itself */
+.form {
+    height: auto; /* Let the height be determined by the content */
+    width: 500px; /* Keep the fixed width for the form container */
+    background-color: #70B9B0;
+    border-radius: 20px;
+    padding: 20px;
+
+    /* To stack your form inputs vertically */
+    display: flex;
+    flex-direction: column;
+    /* You can remove justify-content and align-items here if you want content to fill the space */
+}
